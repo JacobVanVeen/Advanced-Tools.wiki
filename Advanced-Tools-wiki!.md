@@ -11,7 +11,7 @@ The application consists of 300 rotating cubes that shoot out in random directio
 
 ## How to use it
 The user can move the camera using the wasd keys and by pressing the c key can switch between two methods of collision detection:  
-### traditional collision detection
+### Traditional collision detection
 When the application first starts up the traditional collision detection is active. That is, every cube is tested against every other cube.  
 Every cube is a oriented bounding box that is tested using the separating axis theorem.  
 ### Binary space partitioning
