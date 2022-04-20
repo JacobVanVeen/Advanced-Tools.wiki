@@ -25,12 +25,16 @@ The program will generate a csv file when it is closed containing log informatio
 # tests
 What follows are a few test results.
 
-## Traditionaltest A
+## Traditional test A
 300 cubes using the traditional collision detection.  
 Notice how the amount of checks is constant and quite high for 300 cubes.   
 ![](https://github.com/JacobVanVeen/Advanced-Tools/blob/main/images/TtestA/A.PNG?raw=true)  
+![](https://github.com/JacobVanVeen/Advanced-Tools/blob/main/images/TtestA/B.PNG?raw=true)  
 
-
-
+## BSP Test A
+300 cubes again but using the BSP method with a subdivision of 4. (So 64 blocks in total)
+Notice the much lower amount of checks and how it fluxes depending on how many checks are needed.  
+![](https://github.com/JacobVanVeen/Advanced-Tools/blob/main/images/BspTestA/A.PNG?raw=true)  
+![](https://github.com/JacobVanVeen/Advanced-Tools/blob/main/images/BspTestA/B.PNG?raw=true)
 
 
