@@ -32,9 +32,26 @@ Notice how the amount of checks is constant and quite high for 300 cubes.
 ![](https://github.com/JacobVanVeen/Advanced-Tools/blob/main/images/TtestA/B.PNG?raw=true)  
 
 ## BSP Test A
-300 cubes again but using the BSP method with a subdivision of 4. (So 64 blocks in total)
+300 cubes again but using the BSP method with a subdivision of 4. (So 64 blocks in total).
 Notice the much lower amount of checks and how it fluxes depending on how many checks are needed.  
 ![](https://github.com/JacobVanVeen/Advanced-Tools/blob/main/images/BspTestA/A.PNG?raw=true)  
 ![](https://github.com/JacobVanVeen/Advanced-Tools/blob/main/images/BspTestA/B.PNG?raw=true)
+
+## BSP Test B
+300 cubes once more but with a sub division of 6 (216 blocks in total).  
+Even though we're doing much less collision tests here the time per collision checks is much longer.  
+My educated guess is that the application in theory has less tests to do but much more overhead per test. (assigning cubes to cells etc.)  
+![](https://github.com/JacobVanVeen/Advanced-Tools/blob/main/images/BspTestB/A.PNG?raw=true)  
+![](https://github.com/JacobVanVeen/Advanced-Tools/blob/main/images/BspTestB/B.PNG?raw=true)  
+
+
+# Future suggestions 
+These are some ideas to optimize the program more. 
+## Only check cell-cube collisions with neighboring cells.  
+When creating the cells define it's neighbors so it only needs to check if a cube have moved to one of them.  
+## Implement AABB-OBB
+Right now every cube uses OBB but the cells never rotate so it would make sense to implement AABB (axis aligned bounding box) - OBB collision test.  
+## Dynamic BSP tree  
+Instead of defining the sub-divisions change them in real time when a lot of colliders enter a specific cell. 
 
 
